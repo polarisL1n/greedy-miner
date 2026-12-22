@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+coverage/
+.vercel/
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+贪婪矿工-*.json
+
+.godot/
+.export/
+export_credentials.cfg
